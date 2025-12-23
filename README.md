@@ -1,2 +1,3 @@
 # HANGMAN
 Hangman description
+This project is a graphical implementation of the classic Hangman game developed using Python and the Pygame library. The game randomly selects a word from a predefined list, and the player guesses it by clicking on on-screen alphabet buttons. Each incorrect guess progresses the hangman drawing, visually indicating remaining chances. The interface displays the hidden word using underscores, updates correctly guessed letters in real time, and renders different game states such as win and loss screens. The project demonstrates event handling, basic game logic, graphics rendering, and user interaction using Pygame.
